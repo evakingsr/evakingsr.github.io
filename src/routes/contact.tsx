@@ -1,6 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { FileText, Github, Linkedin, Mail } from "lucide-react";
-import resumeAsset from "@/assets/resume.pdf.asset.json";
 import { GetInTouch } from "@/components/get-in-touch";
 import { PageHeader, SiteLayout } from "@/components/site-layout";
 
@@ -92,7 +91,7 @@ function ContactPage() {
         </div>
 
         <a
-          href={resumeAsset.url}
+          href="/Eva-King-Senior-Resume.pdf"
           download="Eva-King-Senior-Resume.pdf"
           className="mx-auto mt-10 flex w-fit items-center gap-3 rounded-full bg-[var(--berry)] px-8 py-4 text-base font-semibold text-[var(--berry-foreground)] shadow-[var(--shadow-soft)] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
         >
