@@ -136,12 +136,17 @@ const skills = [
 
 const certifications = [
   {
+    title: "Best Architecture & Integration Project",
+    issuer: "SEO Tech Developer Innovation Showcase",
+    detail: "Awarded July 2026 | Team project: Cura Motus",
+  },
+  {
     title: "Intermediate Technical Interview Prep Course",
     issuer: "CodePath",
     detail: "Data structures, algorithms, and interview problem solving",
   },
   {
-    title: "HTML & CSS Certification",
+    title: "HTML & CSS Certificate",
     issuer: "Girls Who Code",
     detail: "Issued July 2023 | Wireframing, HTML, CSS",
   },
@@ -267,7 +272,7 @@ function ExperiencePage() {
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-14">
-        <h2 className="text-2xl font-bold">Certifications</h2>
+        <h2 className="text-2xl font-bold">Certificates</h2>
         <div className="mt-6 grid gap-5 sm:grid-cols-2">
           {certifications.map((cert) => (
             <div
