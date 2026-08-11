@@ -272,7 +272,7 @@ function ExperiencePage() {
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-14">
-        <h2 className="text-2xl font-bold">Certifications</h2>
+        <h2 className="text-2xl font-bold">Certificates</h2>
         <div className="mt-6 grid gap-5 sm:grid-cols-2">
           {certifications.map((cert) => (
             <div
