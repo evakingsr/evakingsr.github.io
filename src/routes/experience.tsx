@@ -136,12 +136,17 @@ const skills = [
 
 const certifications = [
   {
+    title: "Best Architecture & Integration Project",
+    issuer: "SEO Tech Developer Innovation Showcase",
+    detail: "Awarded July 2026 | Team project: Cura Motus",
+  },
+  {
     title: "Intermediate Technical Interview Prep Course",
     issuer: "CodePath",
     detail: "Data structures, algorithms, and interview problem solving",
   },
   {
-    title: "HTML & CSS Certification",
+    title: "HTML & CSS Certificate",
     issuer: "Girls Who Code",
     detail: "Issued July 2023 | Wireframing, HTML, CSS",
   },
