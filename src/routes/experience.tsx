@@ -27,14 +27,15 @@ const roles = [
   {
     title: "Full-Stack Developer Intern",
     org: "SEO Tech Developer",
-    period: "May 2026 to August 2026",
-    location: "Remote, New York City, NY",
+    period: "May 2026 to Dec 2026",
+    location: "New York City, NY",
     summary:
-      "Intensive full-stack training program building production-style web apps in cross-functional SCRUM teams.",
+      "Full-stack internship program building production-style web apps in cross-functional Scrum teams.",
     points: [
-      "Completed intensive training in data structures, algorithms, technical interviewing, and full-stack development",
-      "Designed, built, and tested three full-stack web apps in cross-functional SCRUM teams using React, Flask, and Supabase, integrating OpenAI, Gemini, Plaid, and MediaPipe APIs",
-      "Architected the backend for Cura-Motus, an AI powered physical therapy adherence app using real-time pose estimation, awarded Best Architecture and Integration for the program's capstone project",
+      "Collaborated in cross-functional Scrum teams to design, build, and test web applications via sprint planning",
+      "TagAlong (Python, SQLite, Geoapify API, Weather API): weather-aware travel itinerary generator",
+      "PennyPlan (Flask, Supabase, Plaid API): budgeting app syncing bank transactions with AI spending insights",
+      "Cura-Motus (Python, MediaPipe): AI physical therapy-adherence app with real-time pose tracking; earned Best Architecture & Integration at the capstone final, selected by senior engineers among 30 intern teams",
     ],
   },
   {
@@ -57,8 +58,8 @@ const roles = [
     summary:
       "Handled web content migration and prepared environmental datasets for public-facing use.",
     points: [
-      "Migrated and restructured blog content across Squarespace sites, preserving data integrity and reducing platform costs",
-      "Prepared environmental and water-quality datasets for public-facing web integration",
+      "Migrated and consolidated all Squarespace blog posts, cutting the organization's monthly platform costs by $20",
+      "Structured water-quality field data (pH, DO, salinity, turbidity) in Google Sheets for public-facing web integration",
     ],
   },
   {
@@ -100,14 +101,14 @@ const education = [
       "Data Structures I",
       "Data Structures II",
       "Human-Computer Interaction",
-      "Algorithms (Fall 2026)",
-      "Math Foundations of Computer Science (Fall 2026)",
+      "Algorithms",
+      "Math Foundations of Computer Science",
     ],
   },
   {
     school: "DIS Copenhagen",
     degree: "Study Abroad, Spring 2027",
-    period: "Spring 2027",
+    period: "Jan 2027 to May 2027",
     location: "Copenhagen, Denmark",
     courses: ["Complex Networks (core course)", "Artificial Intelligence"],
   },
@@ -126,11 +127,17 @@ const education = [
 ];
 
 const skills = [
-  { group: "Languages", items: ["Java", "Python", "JavaScript", "HTML", "CSS", "SQL"] },
-  { group: "Frameworks & Methods", items: ["Flask", "Wireframing"] },
   {
-    group: "Software",
-    items: ["Visual Studio Code", "IntelliJ IDEA CE", "IDLE", "Wing 101", "Codio"],
+    group: "Languages & Databases",
+    items: ["Java", "Python", "JavaScript", "HTML/CSS", "SQL", "SQLite", "Supabase (PostgreSQL)"],
+  },
+  {
+    group: "Frameworks & Methods",
+    items: ["Flask", "REST APIs", "Agile/Scrum", "Object-Oriented Programming", "Wireframing"],
+  },
+  {
+    group: "Tools",
+    items: ["Git/GitHub", "VS Code", "IntelliJ IDEA CE", "Microsoft Office"],
   },
 ];
 
