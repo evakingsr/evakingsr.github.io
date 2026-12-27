@@ -32,7 +32,7 @@ export const Route = createFileRoute("/")({
 const campusRoles = [
   { title: "Co-President", org: "Smart Woman Securities" },
   { title: "Treasurer", org: "Bowdoin Women in Computer Science" },
-  { title: "Co-Founder & Captain", org: "Bowdoin Women's Club Flag Football" },
+  { title: "Founder & Co-Captain", org: "Bowdoin Women's Club Flag Football" },
   { title: "Operations Assistant", org: "Bowdoin Office of Admissions" },
 ];
 
@@ -128,9 +128,10 @@ function Index() {
             <p>
               My name is Eva, and I&apos;m a junior at Bowdoin College majoring in Computer Science with a
               minor in Latin American and Caribbean Studies. On campus, I&apos;m Co-President of Smart
-              Woman Securities, treasurer of Bowdoin Women in Computer Science, co-founder and captain
+              Woman Securities, treasurer of Bowdoin Women in Computer Science, founder and co-captain
               of Bowdoin Women&apos;s Club Flag Football team, and Operations Assistant in the Office of
-              Admissions. I&apos;m drawn to using code to solve real problems and build things people can
+              Admissions. I recently completed the SEO Tech Developer full-stack internship and am a
+              Career Preparation Fellow with Management Leadership for Tomorrow. I&apos;m drawn to using code to solve real problems and build things people can
               actually use, and I value the collaboration that comes with team projects and campus
               leadership as much as the technical work itself. I build primarily in Java, Python, and
               JavaScript, and I&apos;m currently looking for summer internships in fintech and data
